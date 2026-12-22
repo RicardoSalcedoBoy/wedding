@@ -1,0 +1,1047 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jessica &amp; Ricardo · 19 de marzo de 2027</title>
+<meta name="description" content="Con la bendición de Dios y de nuestros padres, te invitamos a nuestra boda el viernes 19 de marzo de 2027 en Hermosillo, Sonora.">
+<meta name="robots" content="noindex">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Jessica &amp; Ricardo · 19 de marzo de 2027">
+<meta property="og:description" content="Te invitamos a celebrar nuestro amor. Hermosillo, Sonora.">
+<meta property="og:url" content="https://ricardoyjessica.com/wedding/">
+<meta property="og:image" content="https://ricardoyjessica.com/assets/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="../assets/icon.svg">
+<link rel="icon" type="image/png" sizes="192x192" href="../assets/icon-192.png">
+<link rel="apple-touch-icon" href="../assets/icon-192.png">
+<link rel="preload" href="../assets/musica.m4a" as="fetch" type="audio/mp4" crossorigin fetchpriority="high">
+<script src="../support.js"></script>
+</head>
+<body>
+<x-dc>
+
+<helmet>
+  <!-- EmailJS — sends RSVP confirmation emails client-side with no backend -->
+  <script src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+  <script>
+    window.EMAILJS_PUBLIC_KEY  = "qYxnwItd7hHFgV6QK";
+    window.EMAILJS_SERVICE_ID  = "service_3iw5hij";
+    window.EMAILJS_TEMPLATE_ID = "template_5jevn7a";
+    // Interruptor del correo de confirmación: false = no se envía ningún correo.
+    window.EMAIL_ENABLED = true;
+    if (window.emailjs) emailjs.init({ publicKey: window.EMAILJS_PUBLIC_KEY });
+  </script>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="anonymous" />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;1,300;1,400&family=EB+Garamond:ital,wght@0,400;1,400&family=Pinyon+Script&display=swap" rel="stylesheet" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <style>
+    * { margin: 0; padding: 0; box-sizing: border-box; }
+    html, body { background: #f6f1ec; }
+    a { color: #8f2d56; }
+    a:hover { color: #c8829f; }
+
+    @keyframes fadeIn {
+      from { opacity: 0; transform: translateY(18px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes fadeOut {
+      from { opacity: 1; transform: translateY(0); }
+      to   { opacity: 0; transform: translateY(-18px); }
+    }
+    @keyframes fadeInStay {
+      0%   { opacity: 0; transform: translateY(20px); }
+      100% { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes sectionReveal {
+      from { opacity: 0; transform: translateY(30px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes lineDraw {
+      from { width: 0; }
+      to   { width: 60px; }
+    }
+    @keyframes petal1 {
+      0%,100% { transform: rotate(-10deg) translateY(0); }
+      50%     { transform: rotate(-10deg) translateY(-4px); }
+    }
+    @keyframes petal2 {
+      0%,100% { transform: rotate(10deg) translateY(0); }
+      50%     { transform: rotate(10deg) translateY(-4px); }
+    }
+    @keyframes petalFloat {
+      0%   { opacity: 1; transform: translateY(0); }
+      65%  { opacity: 0.85; transform: translateY(-14px); }
+      100% { opacity: 0; transform: translateY(-72px); }
+    }
+    @keyframes modalBackdropIn {
+      from { opacity: 0; }
+      to   { opacity: 1; }
+    }
+    @keyframes modalCardIn {
+      from { opacity: 0; transform: translateY(16px) scale(0.96); }
+      to   { opacity: 1; transform: translateY(0) scale(1); }
+    }
+    @keyframes modalFadeOut {
+      from { opacity: 1; }
+      to   { opacity: 0; }
+    }
+    @keyframes petalDot {
+      0%   { transform: scale(0); opacity: 0; }
+      55%  { transform: scale(1.25); opacity: 1; }
+      100% { transform: scale(1); opacity: 0.85; }
+    }
+
+    /* Flores del Hero: aparecen "dibujándose" desde la esquina exterior hacia adentro */
+    @property --r { syntax: '<percentage>'; inherits: false; initial-value: 0%; }
+    @keyframes florDraw {
+      from { --r: -25%; }
+      to   { --r: 100%; }
+    }
+    .flor {
+      animation: florDraw 3.4s cubic-bezier(0.33, 0.1, 0.3, 1) 0.2s both;
+      -webkit-mask-repeat: no-repeat; mask-repeat: no-repeat;
+    }
+    .flor-tr { -webkit-mask-image: radial-gradient(ellipse at 100% 0%, #000 var(--r), transparent calc(var(--r) + 25%)); mask-image: radial-gradient(ellipse at 100% 0%, #000 var(--r), transparent calc(var(--r) + 25%)); }
+    .flor-tl { -webkit-mask-image: radial-gradient(ellipse at 0% 0%, #000 var(--r), transparent calc(var(--r) + 25%)); mask-image: radial-gradient(ellipse at 0% 0%, #000 var(--r), transparent calc(var(--r) + 25%)); animation-delay: 0.5s; }
+    .flor-br { -webkit-mask-image: radial-gradient(ellipse at 100% 100%, #000 var(--r), transparent calc(var(--r) + 25%)); mask-image: radial-gradient(ellipse at 100% 100%, #000 var(--r), transparent calc(var(--r) + 25%)); animation-delay: 0.8s; }
+    .flor-bl { -webkit-mask-image: radial-gradient(ellipse at 0% 100%, #000 var(--r), transparent calc(var(--r) + 25%)); mask-image: radial-gradient(ellipse at 0% 100%, #000 var(--r), transparent calc(var(--r) + 25%)); animation-delay: 1.1s; }
+    @media (prefers-reduced-motion: reduce) { .flor { animation: none; -webkit-mask-image: none; mask-image: none; } }
+
+    /* Carrusel de "Save the Date": 6 fotos, 5 s cada una (ciclo de 30 s), con cruce suave */
+    @keyframes musicPulse {
+      0%, 100% { box-shadow: 0 0 0 0 rgba(143, 45, 86, 0.30); }
+      50%      { box-shadow: 0 0 0 9px rgba(143, 45, 86, 0); }
+    }
+    @keyframes saveSlide {
+      0%      { opacity: 0; }
+      4%      { opacity: 1; }
+      16.667% { opacity: 1; }
+      20.667% { opacity: 0; }
+      100%    { opacity: 0; }
+    }
+    .slide {
+      position: absolute; inset: 0;
+      background-size: cover; background-position: center 30%;
+      opacity: 0;
+      animation: saveSlide 30s linear infinite;
+    }
+  </style>
+</helmet>
+
+<!-- Intro overlay -->
+<sc-if value="{{ showOverlay }}" hint-placeholder-val="{{ true }}">
+  <div style="
+    position: fixed; inset: 0; z-index: 100;
+    background: #f6f1ec;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    transition: opacity 0.8s ease;
+    opacity: {{ overlayOpacity }};
+  ">
+    <div style="margin-bottom: 32px; opacity: 0.35;">
+      <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+        <path d="M10 20 Q30 5 60 20 Q90 35 110 20" stroke="#8f2d56" stroke-width="1" fill="none"/>
+        <circle cx="60" cy="20" r="3" fill="#8f2d56"/>
+        <circle cx="20" cy="16" r="2" fill="#8f2d56"/>
+        <circle cx="100" cy="16" r="2" fill="#8f2d56"/>
+      </svg>
+    </div>
+
+    <div style="
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 20px; font-weight: 300;
+      color: #3d3733;
+      text-align: center; line-height: 1.5;
+      text-transform: uppercase; letter-spacing: 5px;
+      padding: 0 24px;
+      animation: {{ namesAnim }};
+    ">Con todo nuestro amor</div>
+
+    <div style="margin-top: 32px; opacity: 0.35;">
+      <svg width="120" height="40" viewBox="0 0 120 40" fill="none">
+        <path d="M10 20 Q30 35 60 20 Q90 5 110 20" stroke="#8f2d56" stroke-width="1" fill="none"/>
+        <circle cx="60" cy="20" r="3" fill="#8f2d56"/>
+        <circle cx="20" cy="24" r="2" fill="#8f2d56"/>
+        <circle cx="100" cy="24" r="2" fill="#8f2d56"/>
+      </svg>
+    </div>
+  </div>
+</sc-if>
+
+<!-- Main page -->
+<div style="
+  min-height: 100vh;
+  background: #f6f1ec;
+  max-width: 430px;
+  margin: 0 auto;
+  font-family: 'Cormorant Garamond', serif;
+  color: #3d3733;
+  opacity: {{ pageOpacity }};
+  transition: opacity 0.9s ease;
+">
+
+  <!-- Hero section -->
+  <div style="
+    min-height: 100vh;
+    display: flex; flex-direction: column;
+    align-items: center; justify-content: center;
+    padding: 60px 40px;
+    text-align: center;
+    position: relative;
+  " data-screen-label="Hero">
+    <sc-if value="{{ showHero }}" hint-placeholder-val="{{ false }}">
+    <img class="flor flor-tr" src="../assets/flores-right.png" alt="" style="position: absolute; top: 0; right: 0; width: 101px; height: auto; pointer-events: none; user-select: none;">
+    <img class="flor flor-tl" src="../assets/flores-left.png" alt="" style="position: absolute; top: 11px; left: 0; width: 109px; height: auto; pointer-events: none; user-select: none;">
+    <img class="flor flor-br" src="../assets/flores-bottomright.png" alt="" style="position: absolute; bottom: 0; right: 0; width: 88px; height: auto; pointer-events: none; user-select: none;">
+    <img class="flor flor-bl" src="../assets/flores-bottomleft.png" alt="" style="position: absolute; bottom: 0; left: 34px; width: 106px; height: auto; pointer-events: none; user-select: none;">
+    </sc-if>
+
+    <sc-if value="{{ showHero }}" hint-placeholder-val="{{ false }}">
+      <div style="position: relative; animation: fadeInStay 1.2s ease both;">
+        <sc-if value="{{ noGuest }}" hint-placeholder-val="{{ false }}">
+        <p style="
+          font-size: 19px; font-weight: 300; font-style: italic;
+          line-height: 1.8; color: #86405f;
+          max-width: 320px; margin: 0 auto 48px;
+        ">Porque tienes un lugar especial en nuestro corazón. Nos complacería invitarte a nuestro enlace matrimonial.</p>
+
+        <div style="display: flex; align-items: center; gap: 16px; justify-content: center; margin-bottom: 48px;">
+          <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="2.5" fill="#d0a6bd"/>
+            <circle cx="10" cy="3" r="1.2" fill="#d0a6bd"/>
+            <circle cx="10" cy="17" r="1.2" fill="#d0a6bd"/>
+            <circle cx="3" cy="10" r="1.2" fill="#d0a6bd"/>
+            <circle cx="17" cy="10" r="1.2" fill="#d0a6bd"/>
+          </svg>
+          <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
+        </div>
+        </sc-if>
+
+        <sc-if value="{{ isFamily }}" hint-placeholder-val="{{ false }}">
+        <div style="
+          font-size: 13px; letter-spacing: 5px; text-transform: uppercase;
+          color: #8f2d56; font-weight: 300; margin-bottom: 44px;
+          line-height: 1.8;
+        ">Invitamos a</div>
+
+        <div style="
+          font-size: 48px; font-weight: 300; font-style: italic;
+          line-height: 1.1; color: #3d3733;
+          margin-bottom: 44px;
+        ">{{ familyName }}</div>
+
+        <div style="display: flex; align-items: center; gap: 16px; justify-content: center; margin-bottom: 64px;">
+          <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="2.5" fill="#d0a6bd"/>
+            <circle cx="10" cy="3" r="1.2" fill="#d0a6bd"/>
+            <circle cx="10" cy="17" r="1.2" fill="#d0a6bd"/>
+            <circle cx="3" cy="10" r="1.2" fill="#d0a6bd"/>
+            <circle cx="17" cy="10" r="1.2" fill="#d0a6bd"/>
+          </svg>
+          <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
+        </div>
+
+        <p style="
+          font-size: 19px; font-weight: 300; font-style: italic;
+          line-height: 1.8; color: #86405f;
+          max-width: 320px; margin: 0 auto 40px;
+        ">Porque tienen un lugar especial en nuestro corazón. Nos complacería invitarlos a nuestro enlace matrimonial.</p>
+        </sc-if>
+
+        <sc-if value="{{ hasName }}" hint-placeholder-val="{{ true }}">
+        <div style="
+          font-size: 13px; letter-spacing: 5px; text-transform: uppercase;
+          color: #8f2d56; font-weight: 300; margin-bottom: 44px;
+          line-height: 1.8;
+        ">Invitamos a</div>
+
+        <sc-if value="{{ hasGuest2 }}" hint-placeholder-val="{{ true }}">
+        <div style="
+          font-size: 48px; font-weight: 300; font-style: italic;
+          line-height: 1.1; color: #3d3733;
+          margin-bottom: 8px;
+        ">{{ guest1 }}</div>
+        <div style="font-size: 22px; color: #c8829f; letter-spacing: 8px; margin-bottom: 8px;">&amp;</div>
+        <div style="
+          font-size: 48px; font-weight: 300; font-style: italic;
+          line-height: 1.1; color: #3d3733;
+          margin-bottom: 44px;
+        ">{{ guest2 }}</div>
+        </sc-if>
+        <sc-if value="{{ singleGuest }}" hint-placeholder-val="{{ false }}">
+        <div style="
+          font-size: 48px; font-weight: 300; font-style: italic;
+          line-height: 1.1; color: #3d3733;
+          margin-bottom: 44px;
+        ">{{ guest1 }}</div>
+        </sc-if>
+
+        <div style="display: flex; align-items: center; gap: 16px; justify-content: center; margin-bottom: 64px;">
+          <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
+          <svg width="20" height="20" viewBox="0 0 20 20" fill="none">
+            <circle cx="10" cy="10" r="2.5" fill="#d0a6bd"/>
+            <circle cx="10" cy="3" r="1.2" fill="#d0a6bd"/>
+            <circle cx="10" cy="17" r="1.2" fill="#d0a6bd"/>
+            <circle cx="3" cy="10" r="1.2" fill="#d0a6bd"/>
+            <circle cx="17" cy="10" r="1.2" fill="#d0a6bd"/>
+          </svg>
+          <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
+        </div>
+
+        <sc-if value="{{ hasGuest2 }}" hint-placeholder-val="{{ false }}">
+        <p style="
+          font-size: 19px; font-weight: 300; font-style: italic;
+          line-height: 1.8; color: #86405f;
+          max-width: 320px; margin: 0 auto 40px;
+        ">Porque tienen un lugar especial en nuestro corazón. Nos complacería invitarlos a nuestro enlace matrimonial.</p>
+        </sc-if>
+        <sc-if value="{{ singleGuest }}" hint-placeholder-val="{{ false }}">
+        <p style="
+          font-size: 19px; font-weight: 300; font-style: italic;
+          line-height: 1.8; color: #86405f;
+          max-width: 320px; margin: 0 auto 40px;
+        ">Porque tienes un lugar especial en nuestro corazón. Nos complacería invitarte a nuestro enlace matrimonial.</p>
+        </sc-if>
+        </sc-if>
+
+        <div style="font-size: 13px; letter-spacing: 4px; color: #a4668a; text-transform: uppercase;">Scroll ↓</div>
+      </div>
+    </sc-if>
+
+  </div>
+
+  <!-- Section: Details -->
+  <div style="
+    padding: 72px 36px;
+    text-align: center;
+    border-top: 1px solid #e9d8e1;
+    background: #fbf7f4;
+  " data-screen-label="La Celebracion">
+    <div style="
+      font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+      color: #a4668a; margin-bottom: 36px;
+    ">La Ceremonia</div>
+
+    <div style="
+      font-size: 13px; font-style: italic; letter-spacing: 1px;
+      color: #8f2d56; margin-bottom: 20px;
+    ">Con la bendición de Dios y de nuestros padres</div>
+    <div style="
+      display: flex; flex-direction: column; gap: 14px;
+      margin-bottom: 48px;
+    ">
+      <div style="font-size: 17px; font-style: italic; color: #3d3733; font-weight: 300; line-height: 1.5;">
+        Ana Lilia Valdez Del Cid<br/>Jesús María Ramírez Duarte
+      </div>
+      <div style="width: 24px; height: 1px; background: #d0a6bd; margin: 0 auto;"></div>
+      <div style="font-size: 17px; font-style: italic; color: #3d3733; font-weight: 300; line-height: 1.5;">
+        Alicia Boy Rivera<br/>Jorge Salcedo Correa
+      </div>
+    </div>
+
+    <sc-if value="{{ isPlural }}" hint-placeholder-val="{{ true }}">
+    <p style="
+      font-size: 18px; font-weight: 300; font-style: italic;
+      line-height: 1.9; color: #3d3733;
+      margin-bottom: 0;
+    ">Nos encantaría que nos acompañen a la ceremonia religiosa de nuestra boda el <strong style="font-style: normal; font-weight: 500;">VIERNES 19 DE MARZO DE 2027</strong> en Hermosillo, Sonora. La ceremonia se llevará a cabo en la <em>Parroquia de Nuestra Señora del Rosario de Fátima</em>. Compartir este día con ustedes lo hará aún más especial. Esperamos contar con su presencia.</p>
+    </sc-if>
+    <sc-if value="{{ isSingular }}" hint-placeholder-val="{{ false }}">
+    <p style="
+      font-size: 18px; font-weight: 300; font-style: italic;
+      line-height: 1.9; color: #3d3733;
+      margin-bottom: 0;
+    ">Nos encantaría que nos acompañes a la ceremonia religiosa de nuestra boda el <strong style="font-style: normal; font-weight: 500;">VIERNES 19 DE MARZO DE 2027</strong> en Hermosillo, Sonora. La ceremonia se llevará a cabo en la <em>Parroquia de Nuestra Señora del Rosario de Fátima</em>. Compartir este día contigo lo hará aún más especial. Esperamos contar con tu presencia.</p>
+    </sc-if>
+  </div>
+
+  <!-- Section: Save the Date -->
+  <div style="
+    position: relative;
+    min-height: 560px;
+    display: flex; align-items: center; justify-content: center;
+    text-align: center;
+    overflow: hidden;
+  " data-screen-label="Save the Date">
+    <div style="position: absolute; inset: 0; background: #2b1421;">
+      <div class="slide" style="background-image: url('../assets/pareja-dia.jpeg'); animation-delay: 0s;"></div>
+      <div class="slide" data-bg="../assets/save-2.jpg" style="animation-delay: 5s;"></div>
+      <div class="slide" data-bg="../assets/save-3.jpg" style="animation-delay: 10s;"></div>
+      <div class="slide" data-bg="../assets/save-5.jpg" style="animation-delay: 15s;"></div>
+      <div class="slide" data-bg="../assets/save-6.jpg" style="animation-delay: 20s;"></div>
+      <div class="slide" data-bg="../assets/save-4.jpg" style="animation-delay: 25s;"></div>
+    </div>
+    <div style="
+      position: absolute; inset: 0;
+      background: linear-gradient(180deg, rgba(65,31,49,0.5) 0%, rgba(43,20,33,0.78) 100%);
+    "></div>
+    <div style="position: relative; padding: 72px 32px;">
+      <div style="font-size: 11px; letter-spacing: 5px; text-transform: uppercase; color: #ecc8da; margin-bottom: 18px;">Save the Date</div>
+      <div style="font-family: 'Cormorant Garamond', serif; font-size: 46px; font-style: italic; font-weight: 300; color: #f6f1ec; margin-bottom: 8px;">19 de Marzo</div>
+      <div style="font-size: 13px; letter-spacing: 4px; text-transform: uppercase; color: #ecc8da; margin-bottom: 44px;">2027 &middot; Hermosillo, Sonora</div>
+
+      <div style="display: flex; gap: 10px; justify-content: center;">
+        <div style="min-width: 62px; padding: 16px 8px; border: 1px solid rgba(245,240,230,0.4); background: rgba(65,31,49,0.28);">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; font-style: italic; font-weight: 300; color: #f6f1ec;">{{ countDays }}</div>
+          <div style="font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #ecc8da; margin-top: 6px;">Días</div>
+        </div>
+        <div style="min-width: 62px; padding: 16px 8px; border: 1px solid rgba(245,240,230,0.4); background: rgba(65,31,49,0.28);">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; font-style: italic; font-weight: 300; color: #f6f1ec;">{{ countHours }}</div>
+          <div style="font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #ecc8da; margin-top: 6px;">Horas</div>
+        </div>
+        <div style="min-width: 62px; padding: 16px 8px; border: 1px solid rgba(245,240,230,0.4); background: rgba(65,31,49,0.28);">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; font-style: italic; font-weight: 300; color: #f6f1ec;">{{ countMinutes }}</div>
+          <div style="font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #ecc8da; margin-top: 6px;">Min</div>
+        </div>
+        <div style="min-width: 62px; padding: 16px 8px; border: 1px solid rgba(245,240,230,0.4); background: rgba(65,31,49,0.28);">
+          <div style="font-family: 'Cormorant Garamond', serif; font-size: 30px; font-style: italic; font-weight: 300; color: #f6f1ec;">{{ countSeconds }}</div>
+          <div style="font-size: 9px; letter-spacing: 2px; text-transform: uppercase; color: #ecc8da; margin-top: 6px;">Seg</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Padrinos -->
+  <div style="
+    padding: 72px 36px;
+    text-align: center;
+    border-bottom: 1px solid #e9d8e1;
+    background: #fbf7f4;
+  " data-screen-label="Padrinos">
+    <div style="
+      font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+      color: #a4668a; margin-bottom: 12px;
+    ">Padrinos</div>
+    <div style="
+      font-size: 13px; font-style: italic; color: #8f2d56; margin-bottom: 40px;
+    ">Quienes nos acompañan en este camino</div>
+
+    <div style="display: flex; flex-direction: column; gap: 28px;">
+      <div style="font-size: 18px; font-style: italic; color: #3d3733; font-weight: 300; line-height: 1.6;">
+        Anett Ramírez Valdez<br/>Daniel Edgardo López Castañeda
+      </div>
+      <div style="width: 24px; height: 1px; background: #d0a6bd; margin: 0 auto;"></div>
+      <div style="font-size: 18px; font-style: italic; color: #3d3733; font-weight: 300; line-height: 1.6;">
+        Aurora Robles Valdez<br/>Jesús Federico Monge Robles
+      </div>
+    </div>
+  </div>
+
+  <!-- Section: Map — Iglesia -->
+  <div style="
+    padding: 72px 36px 40px;
+    text-align: center;
+    background: #f6f1ec;
+  " data-screen-label="Mapa Iglesia">
+    <div style="
+      font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+      color: #a4668a; margin-bottom: 28px;
+    ">Misa religiosa</div>
+    <div style="font-size: 29px; font-style: italic; color: #7d0f33; font-weight: 300; margin-bottom: 24px;">3:00 PM</div>
+    <div style="
+      font-size: 17px; font-style: italic; color: #3d3733; font-weight: 300;
+      margin-bottom: 8px;
+    ">Parroquia Ntra. Sra. del Rosario de Fátima</div>
+    <div style="font-size: 13px; color: #94566f; margin-bottom: 36px; font-style: italic;">
+      Guadalupe Victoria y Av. Zacatecas, Col. San Benito
+    </div>
+
+    <div style="
+      max-width: 270px; margin-left: auto; margin-right: auto;
+      border: 1px solid #d6b9ca;
+      border-radius: 2px;
+      overflow: hidden;
+      background: #fefcf8;
+      margin-bottom: 20px;
+    ">
+      <svg viewBox="0 0 340 280" width="100%" style="display: block;" xmlns="http://www.w3.org/2000/svg">
+        <rect width="340" height="280" fill="#fefcf8"/>
+        <line x1="0" y1="70" x2="340" y2="70" stroke="#ede8e0" stroke-width="0.5"/>
+        <line x1="0" y1="210" x2="340" y2="210" stroke="#ede8e0" stroke-width="0.5"/>
+        <line x1="85" y1="0" x2="85" y2="280" stroke="#ede8e0" stroke-width="0.5"/>
+        <line x1="255" y1="0" x2="255" y2="280" stroke="#ede8e0" stroke-width="0.5"/>
+        <rect x="8" y="22" width="126" height="70" rx="2" fill="#dbe7ce"/>
+        <text x="71" y="52" font-family="Georgia, serif" font-size="7.5" fill="#6a7a54" text-anchor="middle">Parque de la</text>
+        <text x="71" y="63" font-family="Georgia, serif" font-size="7.5" fill="#6a7a54" text-anchor="middle">parroquia de</text>
+        <text x="71" y="74" font-family="Georgia, serif" font-size="7.5" fill="#6a7a54" text-anchor="middle">Fátima</text>
+        <rect x="0" y="14" width="340" height="13" fill="#ddd8d0"/>
+        <rect x="0" y="17" width="340" height="7" fill="#e8e4dc"/>
+        <text x="200" y="11" font-family="Georgia, serif" font-size="8" fill="#5a4a3a" letter-spacing="1">Av. Tamaulipas</text>
+        <rect x="0" y="150" width="340" height="16" fill="#ddd8d0"/>
+        <rect x="0" y="154" width="340" height="8" fill="#e8e4dc"/>
+        <text x="14" y="146" font-family="Georgia, serif" font-size="8" fill="#5a4a3a" letter-spacing="1">Av. Zacatecas</text>
+        <rect x="0" y="252" width="340" height="13" fill="#ddd8d0"/>
+        <rect x="0" y="255" width="340" height="7" fill="#e8e4dc"/>
+        <text x="120" y="277" font-family="Georgia, serif" font-size="8" fill="#5a4a3a" letter-spacing="1">Av. San Luis Potosí</text>
+        <rect x="184" y="0" width="14" height="280" fill="#ddd8d0"/>
+        <rect x="187" y="0" width="8" height="280" fill="#e8e4dc"/>
+        <text transform="translate(181, 245) rotate(-90)" font-family="Georgia, serif" font-size="8" fill="#5a4a3a" letter-spacing="1">Calle Guadalupe Victoria</text>
+        <circle cx="168" cy="118" r="10" fill="#3d3733"/>
+        <polygon points="168,146 160,126 176,126" fill="#3d3733"/>
+        <line x1="168" y1="113" x2="168" y2="123" stroke="#fbf5f1" stroke-width="1.5"/>
+        <line x1="164" y1="117" x2="172" y2="117" stroke="#fbf5f1" stroke-width="1.5"/>
+        <rect x="30" y="102" width="122" height="34" rx="2" fill="#fefcf8" stroke="#d0a6bd" stroke-width="0.8"/>
+        <text x="91" y="116" font-family="Georgia, serif" font-size="8.5" fill="#3d3733" text-anchor="middle" font-style="italic">Parroquia del Rosario</text>
+        <text x="91" y="129" font-family="Georgia, serif" font-size="7" fill="#8f2d56" text-anchor="middle">Hermosillo, Sonora</text>
+        <line x1="12" y1="240" x2="62" y2="240" stroke="#8a7060" stroke-width="1.2"/>
+        <line x1="12" y1="236" x2="12" y2="244" stroke="#8a7060" stroke-width="1.2"/>
+        <line x1="62" y1="236" x2="62" y2="244" stroke="#8a7060" stroke-width="1.2"/>
+        <text x="37" y="234" font-family="Georgia, serif" font-size="7" fill="#5a4a3a" text-anchor="middle">100 m</text>
+      </svg>
+    </div>
+
+    <a href="https://www.google.com/maps/place/Parroquia+Nuestra+Se%C3%B1ora+del+Rosario+de+F%C3%A1tima/@29.0907563,-110.9680366,17z/data=!3m1!4b1!4m6!3m5!1s0x86ce843a330ee06d:0x864a86481ac28bbb!8m2!3d29.0907516!4d-110.9654617!16s%2Fg%2F1hf004mxq" target="_blank" style="
+      display: inline-block;
+      padding: 14px 32px;
+      border: 1px solid #8f2d56;
+      color: #86405f;
+      font-family: 'Cormorant Garamond', serif;
+      font-size: 14px; letter-spacing: 3px; text-transform: uppercase;
+      text-decoration: none;
+      background: transparent;
+      transition: all 0.3s;
+    ">Ver Iglesia en Maps</a>
+  </div>
+
+  <!-- Section: Código de vestimenta -->
+  <div style="
+    padding: 72px 36px;
+    text-align: center;
+    border-top: 1px solid #e9d8e1;
+    border-bottom: 1px solid #e9d8e1;
+    background: #fbf7f4;
+  " data-screen-label="Codigo de vestimenta">
+    <div style="
+      font-size: 11px; letter-spacing: 5px; text-transform: uppercase;
+      color: #a4668a; margin-bottom: 28px;
+    ">Código de vestimenta</div>
+    <div style="font-size: 28px; font-style: italic; color: #3d3733; font-weight: 300;">Formal</div>
+    <div style="font-size: 15px; font-style: italic; color: #94566f; margin-top: 14px; line-height: 1.6;">Caballeros: Colores oscuros o grises</div>
+  </div>
+
+  <!-- Section: Presente -->
+  <div style="position: relative; min-height: 520px; display: flex; align-items: center; justify-content: center; text-align: center; overflow: hidden;" data-screen-label="Presente">
+    <div style="position: absolute; inset: 0; background-size: cover; background-position: center top;" data-bg="../assets/pareja-noche.jpeg"></div>
+    <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,8,12,0.5) 0%, rgba(15,8,12,0.8) 100%);"></div>
+    <div style="position: relative; padding: 72px 32px; width: 100%; max-width: 340px; box-sizing: border-box;">
+      <sc-if value="{{ isPlural }}" hint-placeholder-val="{{ false }}">
+      <p style="font-size: 19px; font-style: italic; font-weight: 300; line-height: 1.8; color: #f6f1ec; margin: 0 0 40px;">Para nosotros su presencia es el mejor regalo, sin embargo, si aún así desean brindarnos un obsequio, agradeceríamos que fuera por medio de nuestra mesa de regalos.</p>
+      </sc-if>
+      <sc-if value="{{ isSingular }}" hint-placeholder-val="{{ true }}">
+      <p style="font-size: 19px; font-style: italic; font-weight: 300; line-height: 1.8; color: #f6f1ec; margin: 0 0 40px;">Para nosotros tu presencia es el mejor regalo, sin embargo, si aún así deseas brindarnos un obsequio, agradeceríamos que fuera por medio de nuestra mesa de regalos.</p>
+      </sc-if>
+      <div style="font-size: 11px; letter-spacing: 5px; text-transform: uppercase; color: #ecc8da; margin-bottom: 36px;">Mesa de Regalos</div>
+      <div style="display: flex; flex-direction: column; gap: 14px;">
+        <a href="https://mesaderegalos.liverpool.com.mx/milistaderegalos/60069981" target="_blank" rel="noopener noreferrer" style="display: block; padding: 18px 28px; border: 1px solid #f6f1ec; color: #f6f1ec; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 4px; text-transform: uppercase;">Liverpool</a>
+        <a href="https://www.amazon.com.mx/wedding/share/jessicayricardo" target="_blank" rel="noopener noreferrer" style="display: block; padding: 18px 28px; border: 1px solid #f6f1ec; color: #f6f1ec; text-decoration: none; font-family: 'Cormorant Garamond', serif; font-size: 14px; letter-spacing: 4px; text-transform: uppercase;">Amazon</a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Footer -->
+  <div style="
+    padding: 48px 36px;
+    text-align: center;
+    background: #411f31;
+    color: #d0a6bd;
+  ">
+    <div style="font-family: 'Cormorant Garamond', serif; font-size: 13px; letter-spacing: 5px; text-transform: uppercase; color: #c490ab; margin-bottom: 16px; font-weight: 300;">
+      Con amor
+    </div>
+    <div style="font-size: 22px; font-weight: 300; text-transform: uppercase; letter-spacing: 4px; color: #f5dfe9; line-height: 1.2; margin-bottom: 24px;">
+      Jessica <span style="font-size: 15px; color: #8f2d56; letter-spacing: 2px;">&amp;</span> Ricardo
+    </div>
+    <div style="
+      font-size: 11px; letter-spacing: 4px; text-transform: uppercase;
+      color: #c490ab;
+    ">19 · Marzo · 2027</div>
+  </div>
+
+</div>
+
+<!-- Floating petals, spawned on scroll -->
+<div style="position: fixed; inset: 0; z-index: 3; overflow: hidden; pointer-events: none;">
+  <sc-for list="{{ petals }}" as="p" hint-placeholder-count="0">
+    <div style="{{ p.style }}">
+      <svg style="width: {{ p.size }}px; height: {{ p.size }}px;" viewBox="0 0 20 20" fill="none">
+        <g style="transform-origin: 10px 10px; animation: petalDot 0.5s ease-out both;">
+          <circle cx="10" cy="10" r="2.5" fill="{{ p.color }}"/>
+        </g>
+        <g style="transform-origin: 10px 3px; animation: petalDot 0.5s ease-out 0.12s both;">
+          <circle cx="10" cy="3" r="1.6" fill="{{ p.color }}"/>
+        </g>
+        <g style="transform-origin: 10px 17px; animation: petalDot 0.5s ease-out 0.2s both;">
+          <circle cx="10" cy="17" r="1.6" fill="{{ p.color }}"/>
+        </g>
+        <g style="transform-origin: 3px 10px; animation: petalDot 0.5s ease-out 0.28s both;">
+          <circle cx="3" cy="10" r="1.6" fill="{{ p.color }}"/>
+        </g>
+        <g style="transform-origin: 17px 10px; animation: petalDot 0.5s ease-out 0.36s both;">
+          <circle cx="17" cy="10" r="1.6" fill="{{ p.color }}"/>
+        </g>
+      </svg>
+    </div>
+  </sc-for>
+</div>
+
+<!-- Botón de música: pausa o reanuda la música de fondo -->
+<button onClick="{{ toggleMusic }}" aria-label="Música de fondo" title="Música" style="
+  position: fixed; bottom: 20px; right: max(16px, calc(50vw - 199px)); z-index: 150;
+  animation: {{ musicBtnAnim }};
+  width: 42px; height: 42px; padding: 0; border-radius: 50%;
+  border: 1px solid #d0a6bd; background: rgba(251,245,241,0.92);
+  display: flex; align-items: center; justify-content: center; cursor: pointer;
+">
+  <sc-if value="{{ musicOn }}" hint-placeholder-val="{{ false }}">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8f2d56" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/>
+    <path d="M15.5 9.2a4 4 0 0 1 0 5.6"/>
+    <path d="M18 6.8a7.5 7.5 0 0 1 0 10.4"/>
+  </svg>
+  </sc-if>
+  <sc-if value="{{ musicOff }}" hint-placeholder-val="{{ true }}">
+  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#8f2d56" stroke-width="1.4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M4 9.5v5h3.5L12 18.5v-13L7.5 9.5H4z"/>
+    <path d="M16 9.5l5 5"/>
+    <path d="M21 9.5l-5 5"/>
+  </svg>
+  </sc-if>
+</button>
+
+</x-dc>
+<script type="text/x-dc" data-dc-script>
+class Component extends DCLogic {
+  state = {
+    phase: 0,
+    guest1: '',
+    guest2: '',
+    isFamily: false,
+    familyName: '',
+    maxAttendees: 0,
+    allowPlusOne: false,
+    guestId: '',
+    selectedAttendees: null,
+    now: Date.now(),
+    modalOpen: false,
+    modalClosing: false,
+    confirmed: false,
+    petals: [],
+    musicOn: false,
+  };
+
+  weddingTarget = new Date('2027-03-19T15:00:00').getTime();
+  petalColors = ['#d0a6bd', '#c8829f', '#93a17f', '#e0c5d3'];
+  petalId = 0;
+  lastPetalSpawn = 0;
+
+  // Música de fondo (muy suave). Los navegadores no permiten sonido automático: arranca con el
+  // primer toque del invitado y sube poco a poco. El botón la pausa o la reanuda y recuerda la elección.
+  fadeMusicTo = (target, ms, done) => {
+    clearInterval(this._musicFade);
+    const a = this._audio;
+    if (!a) return;
+    const from = a.volume, t0 = performance.now();
+    this._musicFade = setInterval(() => {
+      const k = Math.min(1, (performance.now() - t0) / ms);
+      a.volume = from + (target - from) * k;
+      if (k >= 1) { clearInterval(this._musicFade); if (done) done(); }
+    }, 50);
+  };
+
+  playMusic = () => {
+    if (!this._audio) {
+      const a = new Audio(this._musicUrl || '../assets/musica.m4a');
+      a.loop = true;
+      a.preload = 'auto';
+      a.volume = 0.4;
+      this._audio = a;
+    }
+    if (this._audio.volume < 0.4) this._audio.volume = 0.4;
+    const started = this._audio.play();
+    return Promise.resolve(started).then(() => {
+      this.fadeMusicTo(0.7, 600);
+      this.setState({ musicOn: true });
+      this.removeMusicListeners();
+      return true;
+    }).catch(() => false);
+  };
+
+  pauseMusic = () => {
+    this.setState({ musicOn: false });
+    this.fadeMusicTo(0, 800, () => { if (this._audio) this._audio.pause(); });
+  };
+
+  // Al picar la bocina, la música empieza de inmediato (el archivo ya está descargado y listo).
+  toggleMusic = () => {
+    if (this.state.musicOn) { this._musicMuted = true; this.pauseMusic(); }
+    else { this._musicMuted = false; this.playMusic(); }
+  };
+
+  loadDeferredImages = () => {
+    document.querySelectorAll('[data-bg]').forEach(el => {
+      const src = el.getAttribute('data-bg');
+      if (src) { el.style.backgroundImage = "url('" + src + "')"; el.removeAttribute('data-bg'); }
+    });
+  };
+
+  initMusic = () => {
+    this._musicMuted = false;
+    // Se baja el archivo y se deja listo desde que carga la página, para que suene sin esperar
+    if (window.fetch) {
+      fetch('../assets/musica.m4a').then(r => (r.ok ? r.blob() : null)).then(b => {
+        if (!b) return;
+        this._musicUrl = URL.createObjectURL(b);
+        if (!this._audio) {
+          const a = new Audio(this._musicUrl);
+          a.loop = true;
+          a.preload = 'auto';
+          a.volume = 0.4;
+          this._audio = a;
+        }
+      }).catch(() => {}).then(() => this.loadDeferredImages());
+    }
+    // Las fotos que no se ven al abrir (carrusel y confirmación) se piden cuando la música ya está
+    // lista, o a los 4 s como máximo, para que no le quiten ancho de banda al audio.
+    this._deferTimer = setTimeout(this.loadDeferredImages, 4000);
+    // Intento automático a los 3 s de cargar la página. Muchos navegadores (sobre todo en celular)
+    // bloquean el sonido automático; si lo bloquean, arranca con el primer toque del invitado.
+    const sinceLoad = (window.performance && performance.now) ? performance.now() : 0;
+    this._autoMusic = setTimeout(() => {
+      if (!this._musicMuted && !this.state.musicOn) this.playMusic();
+    }, Math.max(300, 3000 - sinceLoad));
+    this._firstTap = () => {
+      if (this._musicMuted || this.state.musicOn) return;
+      this.playMusic();
+    };
+    this._musicEvents = ['touchend', 'click', 'keydown'];
+    this._musicEvents.forEach(ev => window.addEventListener(ev, this._firstTap, { passive: true }));
+    this._onVisibility = () => {
+      const a = this._audio;
+      if (!a) return;
+      if (document.hidden) a.pause();
+      else if (this.state.musicOn && !this._musicMuted) a.play().catch(() => {});
+    };
+    document.addEventListener('visibilitychange', this._onVisibility);
+  };
+
+  removeMusicListeners = () => {
+    (this._musicEvents || []).forEach(ev => window.removeEventListener(ev, this._firstTap));
+  };
+
+  spawnPetal = () => {
+    const t = Date.now();
+    if (t - this.lastPetalSpawn < 260) return;
+    this.lastPetalSpawn = t;
+    const id = ++this.petalId;
+    const left = (5 + Math.random() * 90).toFixed(1);
+    const top = (5 + Math.random() * 85).toFixed(1);
+    const size = Math.round(14 + Math.random() * 14);
+    const duration = (4 + Math.random() * 2.5).toFixed(1);
+    const color = this.petalColors[Math.floor(Math.random() * this.petalColors.length)];
+    const style = `position:absolute; left:${left}vw; top:${top}vh; opacity:0; animation: petalFloat ${duration}s ease-out forwards;`;
+    this.setState(s => ({ petals: [...s.petals, { id, style, size, color }].slice(-14) }));
+    setTimeout(() => {
+      this.setState(s => ({ petals: s.petals.filter(p => p.id !== id) }));
+    }, duration * 1000 + 200);
+  };
+
+  // Scroll-scrubbed reveal: each block of text starts hidden (opacity 0, 50px lower,
+  // 95% size) and settles into place as it scrolls up the screen, and hides again if
+  // you scroll back. Progressive enhancement: nothing is hidden unless this runs.
+  startScrollReveal = () => {
+    if (window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches) return () => {};
+
+    const SEL = [
+      '[data-screen-label="La Celebracion"] > *',
+      '[data-screen-label="Save the Date"] > div:last-child > *',
+      '[data-screen-label="Padrinos"] > *',
+      '[data-screen-label="Codigo de vestimenta"] > *',
+      '[data-screen-label="Mapa Iglesia"] > *',
+      '[data-screen-label="Presente"] > div:last-child > *',
+    ].join(',');
+    const START = 0.9;  // element top at 90% of the viewport height -> fully hidden
+    const END = 0.7;    // element top at 70% of the viewport height -> fully shown
+    const TAU = 0.55;   // seconds of smoothing lag (feels like GSAP scrub: 2)
+
+    const known = new WeakMap();
+    let raf = 0, last = 0, alive = true;
+
+    // Layout position that ignores our own transforms, so the effect can't feed back on itself.
+    const layoutTop = el => { let y = 0; for (let n = el; n; n = n.offsetParent) y += n.offsetTop; return y; };
+
+    const paint = (el, st) => {
+      const cur = st.cur;
+      if (st.painted === cur) return;
+      st.painted = cur;
+      if (cur >= 0.999) {
+        el.style.opacity = '';
+        el.style.transform = '';
+        el.style.willChange = '';
+        return;
+      }
+      const e = 1 - (1 - cur) * (1 - cur);  // power2.out
+      el.style.opacity = e.toFixed(3);
+      el.style.transform = `translateY(${(50 * (1 - e)).toFixed(1)}px) scale(${(0.95 + 0.05 * e).toFixed(4)})`;
+      el.style.willChange = 'opacity, transform';
+    };
+
+    const tick = now => {
+      raf = 0;
+      if (!alive) return;
+      const dt = Math.min(0.1, (now - (last || now)) / 1000);
+      last = now;
+      const vh = window.innerHeight;
+      const sy = window.scrollY;
+      let busy = false;
+
+      document.querySelectorAll(SEL).forEach(el => {
+        const top = layoutTop(el) - sy;
+        const target = Math.max(0, Math.min(1, (START * vh - top) / ((START - END) * vh)));
+        let st = known.get(el);
+        if (!st) { st = { cur: target, painted: -1 }; known.set(el, st); }   // first sight: no animation from 0
+        else if (st.cur !== target) {
+          st.cur += (target - st.cur) * (1 - Math.exp(-dt / TAU));
+          if (Math.abs(target - st.cur) < 0.002) st.cur = target;
+        }
+        if (st.cur !== target) busy = true;
+        paint(el, st);
+      });
+
+      if (busy) schedule();
+    };
+
+    const schedule = () => { if (!raf && alive) raf = requestAnimationFrame(tick); };
+
+    window.addEventListener('scroll', schedule, { passive: true });
+    window.addEventListener('resize', schedule);
+    window.addEventListener('load', schedule);
+    const poll = setInterval(schedule, 1000);   // catches re-mounted blocks and layout shifts
+    schedule();
+
+    return () => {
+      alive = false;
+      cancelAnimationFrame(raf);
+      clearInterval(poll);
+      window.removeEventListener('scroll', schedule);
+      window.removeEventListener('resize', schedule);
+      window.removeEventListener('load', schedule);
+    };
+  };
+
+  componentDidMount() {
+    this._tick = setInterval(() => this.setState({ now: Date.now() }), 1000);
+    this._stopReveal = this.startScrollReveal();
+    window.addEventListener('scroll', this.spawnPetal, { passive: true });
+    this.initMusic();
+    window.scrollTo(0, 0);
+    document.body.style.overflow = 'hidden';
+
+    const params = new URLSearchParams(window.location.search);
+    let g1 = '', g2 = '', isFamily = false, familyName = '', maxAttendees = 0, allowPlusOne = false, guestId = '';
+    const encoded = params.get('i');
+    if (encoded) {
+      try {
+        const decoded = decodeURIComponent(escape(atob(encoded)));
+        const parts = decoded.split('|');
+        if (parts[0] === 'FAM') {
+          isFamily = true;
+          familyName = parts[1] || '';
+          maxAttendees = parseInt(parts[2], 10) || 0;
+          guestId = parts[3] || '';
+        } else {
+          if (parts[0]) g1 = parts[0];
+          if (parts[1]) g2 = parts[1];
+          if (parseInt(parts[2], 10) === 2) allowPlusOne = true;
+          guestId = parts[3] || '';
+        }
+      } catch (e) {}
+    }
+    this.setState({ guest1: g1, guest2: g2, isFamily, familyName, maxAttendees, allowPlusOne, guestId });
+
+    setTimeout(() => {
+      this.setState({ phase: 1 });
+    }, 3000);
+
+    setTimeout(() => {
+      window.scrollTo(0, 0);
+      this.setState({ phase: 2 });
+    }, 3800);
+
+    setTimeout(() => {
+      document.body.style.overflow = '';
+    }, 5300);
+  }
+
+  componentWillUnmount() {
+    clearInterval(this._tick);
+    if (this._stopReveal) this._stopReveal();
+    window.removeEventListener('scroll', this.spawnPetal);
+    this.removeMusicListeners();
+    document.removeEventListener('visibilitychange', this._onVisibility);
+    clearInterval(this._musicFade);
+    clearTimeout(this._autoMusic);
+    clearTimeout(this._deferTimer);
+    if (this._audio) this._audio.pause();
+  }
+
+  renderVals() {
+    const { phase, guest1, guest2, isFamily, familyName, maxAttendees, allowPlusOne, guestId, selectedAttendees, now, modalOpen, modalClosing, confirmed, petals, musicOn } = this.state;
+    const diff = Math.max(0, this.weddingTarget - now);
+    const pad = n => String(n).padStart(2, '0');
+    const countDays = Math.floor(diff / 86400000);
+    const countHours = pad(Math.floor((diff % 86400000) / 3600000));
+    const countMinutes = pad(Math.floor((diff % 3600000) / 60000));
+    const countSeconds = pad(Math.floor((diff % 60000) / 1000));
+
+    const hasGuest2 = !!guest2;
+    const isPlural = hasGuest2 || isFamily;
+    const isSingular = !isPlural;
+    const singleGuest = !!guest1 && !guest2;
+    const showPlusOne = singleGuest && allowPlusOne && !isFamily;
+    const needsSelection = isFamily || showPlusOne;
+    const confirmDisabled = needsSelection && !selectedAttendees;
+    const attendeeQuestion = isFamily ? 'Número de asistentes' : (showPlusOne ? '¿Deseas que alguien te acompañe?' : '');
+
+    const btnBase = 'min-width:44px; padding:10px 0; border:1px solid #8f2d56; font-family:\'Cormorant Garamond\', serif; font-size:15px; cursor:pointer; background:transparent; color:#8f2d56;';
+    const btnSelected = 'background:#8f2d56; color:#f6f1ec;';
+    const optionCount = isFamily ? maxAttendees : (showPlusOne ? 2 : 0);
+    const attendeeOptions = Array.from({ length: optionCount }, (_, idx) => {
+      const n = idx + 1;
+      const selected = selectedAttendees === n;
+      const label = isFamily ? String(n) : (n === 1 ? 'Sí' : 'No');
+      return {
+        n,
+        label,
+        selected,
+        style: btnBase + (selected ? btnSelected : ''),
+        select: () => this.setState({ selectedAttendees: n }),
+      };
+    });
+
+    return {
+      guest1,
+      guest2,
+      isFamily,
+      familyName,
+      hasName: !!guest1,
+      noGuest: !guest1 && !isFamily,
+      hasGuest2,
+      singleGuest,
+      showPlusOne,
+      needsSelection,
+      attendeeQuestion,
+      isPlural,
+      isSingular,
+      showOverlay: phase < 2,
+      overlayOpacity: phase === 1 ? 0 : 1,
+      namesAnim: phase === 0
+        ? 'fadeIn 1s ease both 0.3s'
+        : 'fadeOut 0.8s ease both',
+      pageOpacity: phase === 2 ? 1 : 0,
+      showHero: phase === 2,
+      countDays,
+      countHours,
+      countMinutes,
+      countSeconds,
+      modalOpen,
+      modalBackdropAnim: modalClosing
+        ? 'modalFadeOut 1s ease both'
+        : 'modalBackdropIn 1.2s ease both',
+      confirmed,
+      notConfirmed: !confirmed,
+      petals,
+      musicOn,
+      musicOff: !musicOn,
+      musicBtnAnim: musicOn ? 'none' : 'musicPulse 2.4s ease-in-out infinite',
+      toggleMusic: this.toggleMusic,
+      attendeeOptions,
+      confirmDisabled,
+      confirmButtonStyle: 'width: 100%; padding: 16px; border: 1px solid #8f2d56; background: '
+        + (confirmDisabled ? '#d0a6bd' : '#8f2d56')
+        + '; color: #f6f1ec; font-family: \'Cormorant Garamond\', serif; font-size: 14px; letter-spacing: 3px; text-transform: uppercase; cursor: '
+        + (confirmDisabled ? 'not-allowed' : 'pointer') + ';',
+      openModal: () => {
+        clearTimeout(this._closeTimer);
+        clearTimeout(this._fadeTimer);
+        this.setState({ modalOpen: true, modalClosing: false, confirmed: false, selectedAttendees: null });
+      },
+      closeModal: () => {
+        clearTimeout(this._closeTimer);
+        clearTimeout(this._fadeTimer);
+        this.setState({ modalOpen: false, modalClosing: false });
+      },
+      stopProp: e => e.stopPropagation(),
+      confirmAttendance: () => {
+        if (needsSelection && !selectedAttendees) return;
+        this.setState({ confirmed: true });
+
+        let nombre, bodyMessage;
+        if (isFamily) {
+          nombre = familyName;
+          bodyMessage = `${/^familia\b/i.test(familyName) ? '' : 'La familia '}${familyName} confirmó su asistencia. Número de asistentes: ${selectedAttendees}.`;
+        } else if (hasGuest2) {
+          nombre = `${guest1} & ${guest2}`;
+          bodyMessage = `${guest1} y ${guest2} confirmaron su asistencia.`;
+        } else if (showPlusOne) {
+          nombre = guest1;
+          bodyMessage = selectedAttendees === 1
+            ? `${guest1} confirmó su asistencia y vendrá acompañado (+1).`
+            : `${guest1} confirmó su asistencia (sin acompañante).`;
+        } else {
+          nombre = guest1 || 'Invitado';
+          bodyMessage = `${nombre} confirmó su asistencia.`;
+        }
+
+        bodyMessage += ' (Invitación solo a la misa)';
+
+        if (guestId) {
+          bodyMessage += `\n\nID: ${guestId}`;
+        }
+
+        // Seguridad: solo se envía el correo si el enlace trae un invitado completo
+        // (nombre, o familia con su número de invitaciones, y un ID). Si falta algo
+        // —sin parámetro ?i=, enlace alterado o incompleto— el botón funciona pero no se manda nada.
+        const guestKnown = isFamily
+          ? !!familyName && maxAttendees > 0 && Number(selectedAttendees) >= 1 && Number(selectedAttendees) <= maxAttendees
+          : !!guest1;
+        const canSendEmail = guestKnown && !!guestId;
+
+        if (window.EMAIL_ENABLED && canSendEmail && window.emailjs) {
+          emailjs.init({ publicKey: window.EMAILJS_PUBLIC_KEY });
+          emailjs.send(window.EMAILJS_SERVICE_ID, window.EMAILJS_TEMPLATE_ID, {
+            title: `Confirmacion (solo misa) - ${nombre}` + (guestId ? ` (${guestId})` : ''),
+            name: nombre,
+            from_name: nombre,
+            message: bodyMessage,
+            email: '',
+          }).catch(err => console.error('EmailJS error:', err));
+        }
+
+        // WhatsApp: abre el chat con el mensaje prellenado; el invitado solo debe pulsar enviar
+        // Enlace personalizado (invitado completo): mensaje como antes. Visita general sin enlace:
+        // el mensaje trae un espacio para que la persona escriba su nombre.
+        const waText = canSendEmail
+          ? '¡Confirmo Asistencía para la misa de su boda! 🥂🎂💍🎉'
+          : '¡Confirmo mi asistencia a la misa de tu boda, a nombre de ______! 🥂🎂💍🎉';
+        window.open('https://wa.me/526623436459?text=' + encodeURIComponent(waText), '_blank', 'noopener');
+
+        this._closeTimer = setTimeout(() => {
+          this.setState({ modalClosing: true });
+          this._fadeTimer = setTimeout(() => {
+            this.setState({ modalOpen: false, modalClosing: false });
+          }, 1000);
+        }, 2000);
+      },
+    };
+  }
+}
+
+</script>
+</body>
+</html>
