@@ -207,7 +207,7 @@
           font-size: 19px; font-weight: 300; font-style: italic;
           line-height: 1.8; color: #86405f;
           max-width: 320px; margin: 0 auto 48px;
-        ">Porque tienes un lugar especial en nuestro corazón, nos complacería invitarte a nuestro enlace matrimonial.</p>
+        ">Porque tienen un lugar especial en nuestro corazón, nos complacería invitarlos a nuestro enlace matrimonial.</p>
 
         <div style="display: flex; align-items: center; gap: 16px; justify-content: center; margin-bottom: 48px;">
           <div style="height: 1px; width: 48px; background: #d0a6bd;"></div>
@@ -350,14 +350,14 @@
       font-size: 18px; font-weight: 300; font-style: italic;
       line-height: 1.9; color: #3d3733;
       margin-bottom: 0;
-    ">Nos encantaría que nos acompañaran a la ceremonia religiosa de nuestra boda el <strong style="font-style: normal; font-weight: 500;">viernes 19 de marzo de 2027</strong> en Hermosillo, Sonora.<br><br>La ceremonia tendrá lugar en la <em>Parroquia de Nuestra Señora del Rosario de Fátima</em>. Compartir este día con ustedes lo hará aún más especial.<br><br>Esperamos contar con su presencia.</p>
+    ">Nos encantaría que nos acompañaran a la ceremonia religiosa de nuestra boda el <strong style="font-style: normal; font-weight: 500;">viernes 19 de marzo de 2027</strong> en Hermosillo, Sonora.<span style="display: block; height: 0.6em;"></span>La ceremonia tendrá lugar en la <em>Parroquia de Nuestra Señora del Rosario de Fátima</em>. Compartir este día con ustedes lo hará aún más especial.<span style="display: block; height: 0.6em;"></span>Esperamos contar con su presencia.</p>
     </sc-if>
     <sc-if value="{{ isSingular }}" hint-placeholder-val="{{ false }}">
     <p style="
       font-size: 18px; font-weight: 300; font-style: italic;
       line-height: 1.9; color: #3d3733;
       margin-bottom: 0;
-    ">Nos encantaría que nos acompañaras a la ceremonia religiosa de nuestra boda el <strong style="font-style: normal; font-weight: 500;">viernes 19 de marzo de 2027</strong> en Hermosillo, Sonora.<br><br>La ceremonia tendrá lugar en la <em>Parroquia de Nuestra Señora del Rosario de Fátima</em>. Compartir este día contigo lo hará aún más especial.<br><br>Esperamos contar con tu presencia.</p>
+    ">Nos encantaría que nos acompañaras a la ceremonia religiosa de nuestra boda el <strong style="font-style: normal; font-weight: 500;">viernes 19 de marzo de 2027</strong> en Hermosillo, Sonora.<span style="display: block; height: 0.6em;"></span>La ceremonia tendrá lugar en la <em>Parroquia de Nuestra Señora del Rosario de Fátima</em>. Compartir este día contigo lo hará aún más especial.<span style="display: block; height: 0.6em;"></span>Esperamos contar con tu presencia.</p>
     </sc-if>
   </div>
 
@@ -531,10 +531,10 @@
     <div style="position: absolute; inset: 0; background: linear-gradient(180deg, rgba(15,8,12,0.5) 0%, rgba(15,8,12,0.8) 100%);"></div>
     <div style="position: relative; padding: 72px 32px; width: 100%; max-width: 340px; box-sizing: border-box;">
       <sc-if value="{{ isPlural }}" hint-placeholder-val="{{ false }}">
-      <p style="font-size: 19px; font-style: italic; font-weight: 300; line-height: 1.8; color: #f6f1ec; margin: 0 0 40px;">Para nosotros su presencia es el mejor regalo, sin embargo, si aún así desean brindarnos un obsequio, agradeceríamos que fuera por medio de nuestra mesa de regalos.</p>
+      <p style="font-size: 19px; font-style: italic; font-weight: 300; line-height: 1.8; color: #f6f1ec; margin: 0 0 40px;">Para nosotros su presencia es el mejor regalo, sin embargo, si aun así desean brindarnos un obsequio, agradeceríamos que fuera por medio de nuestra mesa de regalos.</p>
       </sc-if>
       <sc-if value="{{ isSingular }}" hint-placeholder-val="{{ true }}">
-      <p style="font-size: 19px; font-style: italic; font-weight: 300; line-height: 1.8; color: #f6f1ec; margin: 0 0 40px;">Para nosotros tu presencia es el mejor regalo, sin embargo, si aún así deseas brindarnos un obsequio, agradeceríamos que fuera por medio de nuestra mesa de regalos.</p>
+      <p style="font-size: 19px; font-style: italic; font-weight: 300; line-height: 1.8; color: #f6f1ec; margin: 0 0 40px;">Para nosotros tu presencia es el mejor regalo, sin embargo, si aun así deseas brindarnos un obsequio, agradeceríamos que fuera por medio de nuestra mesa de regalos.</p>
       </sc-if>
       <div style="font-size: 11px; letter-spacing: 5px; text-transform: uppercase; color: #ecc8da; margin-bottom: 36px;">Mesa de Regalos</div>
       <div style="display: flex; flex-direction: column; gap: 14px;">
@@ -900,7 +900,7 @@ class Component extends DCLogic {
     const countSeconds = pad(Math.floor((diff % 60000) / 1000));
 
     const hasGuest2 = !!guest2;
-    const isPlural = hasGuest2 || isFamily;
+    const isPlural = hasGuest2 || isFamily || !guest1;
     const isSingular = !isPlural;
     const singleGuest = !!guest1 && !guest2;
     const showPlusOne = singleGuest && allowPlusOne && !isFamily;
